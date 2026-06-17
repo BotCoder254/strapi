@@ -62,7 +62,7 @@
     "yup": "0.32.9"
   },
   "devDependencies": {
-    "@strapi/admin": "5.5.2",
+    "@strapi/admin": "5.33.3",
     "@strapi/pack-up": "5.0.2",
     "@strapi/types": "5.5.2",
     "@testing-library/react": "15.0.7",
