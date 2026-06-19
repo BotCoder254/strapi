@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "@strapi/sdk-plugin": "^5.2.0",
-    "@strapi/strapi": "5.5.2",
+    "@strapi/strapi": "5.37.0",
     "@strapi/types": "5.5.2",
     "@types/graphql-depth-limit": "1.1.5",
     "@types/koa-bodyparser": "4.3.12",
